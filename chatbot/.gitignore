@@ -1,0 +1,27 @@
+# Python artifacts
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+
+# Virtual environments
+
+.venv
+venv/
+.env
+./backend/.env
+
+# Node / frontend artifacts
+node_modules/
+build/
+dist/
+*.log
+
+# Editor files
+*.swp
+*.swo
+*.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
